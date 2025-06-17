@@ -4,9 +4,11 @@
 # My Name Is HASSAN RIDWANULLAH.
 
 I have recently embarked on a career change journey in order to become a Software Tester💻🧪.
+
 This career path has interested me for quite a while, so I am excited to be given a chance to prove my skills. 
 I believe that high quality is the bestselling point of services and products. 
-Thanks to my diversified experience I have highly developed interpersonal skills and empathy, 
+Thanks to my diversified experience, 
+I have highly developed interpersonal skills and empathy, 
 which help me see the bigger picture and function well within a team. 
 My international experience has also equipped me with valuable tools, such as open-mindedness and adaptability. 
 In this portfolio I would like to share my testing knowledge and exhibit my technical skills, 
