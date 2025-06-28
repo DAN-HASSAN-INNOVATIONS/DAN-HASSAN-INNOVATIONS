@@ -19,7 +19,7 @@ This is why I am now looking for a junior position in testing.
 # My Experience
 
 
-My previous experience varies from Frontend Development & Data Anylytics through customer service support and Technical Writing at Self-Worth Technologies.
+My previous experience varies from Frontend Development & Blockchain development through customer service and IT support at Self-Worth Technologies.
 
  My career I have participated in two projects where I was able to test software during my learning days at **POWER LEARN PROJECT** as a Manual Tester. One of them was testing web-based Health Tracker  Dashboard and the other concerned web-based application for Customer relations management. In both cases I did have test cases or scenarios prepared, I have been following processes and using my experience. Bugs found by me was reported to supervisor using GitHub issues and LMS. Right now I am also active as a Freelance Tester on Upwork.
 
