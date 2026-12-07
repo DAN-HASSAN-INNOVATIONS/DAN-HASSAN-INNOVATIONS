@@ -1,8 +1,8 @@
 # HASSAN RIDWANULLAH
 
-# Cloud Engineering | AI/ML | Applied Research
+# Beyond Infrastructure. Into Intelligence.
 
-Computer Science | Cloud Engineering | Artificial Intelligence | Machine Learning | Applied Research
+*Computer Science | Cloud Engineering | Artificial Intelligence | Machine Learning | Applied Research*
 
 I'm passionate about building technology that matters.
 
