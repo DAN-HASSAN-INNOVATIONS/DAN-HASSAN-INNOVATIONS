@@ -1,6 +1,6 @@
 # HASSAN RIDWANULLAH
 
-# ENGINEER IN PROGRESS. RESEARCHER BY AMBITION.
+# Cloud Engineering | AI/ML | Applied Research
 
 Computer Science | Cloud Engineering | Artificial Intelligence | Machine Learning | Applied Research
 
